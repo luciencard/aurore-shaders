@@ -33,7 +33,7 @@ float nightAmount() { return 1.0 - smoothstep(-0.14, 0.02, sunHeight()); }
 vec3 sunLightColor() {
     vec3 day = vec3(1.00, 0.91, 0.78) * 2.0;
     vec3 sunset = vec3(1.00, 0.46, 0.16) * 1.8;
-    vec3 night = vec3(0.32, 0.42, 0.75) * 0.42;
+    vec3 night = vec3(0.32, 0.42, 0.75) * 0.26;
     vec3 c = mix(day, sunset, sunsetAmount() * (1.0 - nightAmount()));
     c = mix(c, night, nightAmount());
     // the light fades when the sun or moon touches the horizon
@@ -45,7 +45,7 @@ vec3 sunLightColor() {
 vec3 ambientColor() {
     vec3 day = vec3(0.45, 0.58, 0.85) * 0.95;
     vec3 sunset = vec3(0.55, 0.40, 0.50) * 0.55;
-    vec3 night = vec3(0.07, 0.09, 0.17) * 0.75;
+    vec3 night = vec3(0.07, 0.09, 0.17) * 0.5;
     vec3 c = mix(day, sunset, sunsetAmount() * (1.0 - nightAmount()));
     c = mix(c, night, nightAmount());
     vec3 rain = vec3(dot(c, vec3(0.33))) * 0.8;
