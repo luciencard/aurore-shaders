@@ -11,7 +11,8 @@
 - **3 profiles:** Low, Medium (default) and High: pick Low if your PC struggles
 
 📥 **Download:** [Modrinth](https://modrinth.com/shader/aurore-shaders)
-🎬 **Video:** [YouTube](VIDEO_URL)
+🎬 **Video:** [YouTube](https://youtu.be/HzsAw2pL8qc)
+📖 **Wiki:** [How to install and set it up](https://github.com/luciencard/aurore-shaders/wiki)
 🐞 **Bugs / ideas:** [Issues](https://github.com/luciencard/aurore-shaders/issues)
 
 ## Features
@@ -33,7 +34,7 @@
 ## Performance tips
 - If the game is slow, choose the **Low** profile in the shader options (smaller shadow map, shorter shadow distance).
 - A render distance of 8 to 12 chunks is a good choice on an 8 GB PC.
-- Shadows cost the most: set *Shadow softness* to *Sharp*, the shadow resolution to 1024 and the shadow distance to 64.
+- Shadows cost the most: set *Shadow softness* to *Sharp*, *Shadow detail* to 1024 and the shadow distance to 64.
 
 ---
 
